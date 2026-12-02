@@ -16,3 +16,12 @@ h1, h2 { font-weight: 600; }
 .cols.sidebar-left { grid-template-columns: 360px 1fr; }
 .col { min-width: 0; }
 @media (max-width: 700px) { .cols, .cols.sidebar-left { grid-template-columns: 1fr; } .wrap { padding: 12px; } .site-header a { display: none; } }
+.tester { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px 24px; padding: 10px 16px; background: #16181d; color: #fff; font: 14px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.tester p { margin: 0; flex: 1; min-width: 0; }
+.tester p b { display: block; font-size: 15px; }
+.tester p span { opacity: .8; }
+.tester a { color: #fff; text-decoration: none; font-weight: 600; white-space: nowrap; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,.14); }
+.tester a:hover { background: rgba(255,255,255,.26); }
+.tester a.next { background: #fff; color: #16181d; }
+.tester nav { display: flex; gap: 8px; }
+@media (max-width: 700px) { .tester { flex-wrap: wrap; position: static; } .tester p { order: 3; flex-basis: 100%; } .tester nav { margin-left: auto; } }
